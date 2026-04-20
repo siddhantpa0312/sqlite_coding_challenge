@@ -1,0 +1,10 @@
+- Total item-level revenue across all orders is **$38,801.19**.
+- The top 5 customers by spend are Jacob Foster ($8,722.67), Ethan Gomez ($8,206.19), Sophia Ahmed ($5,471.57), Lucas Hale ($4,438.25), and Emma Young ($4,409.83).
+- Electronics is the largest category at **$25,364.23** (about **65.37%** of all revenue).
+- Furniture is second at **$12,712.00**, and Electronics + Furniture together contribute about **98.13%** of total revenue.
+- Grocery ($405.72) and Stationery ($319.24) are very small contributors relative to the top two categories.
+- Using only `Delivered` orders reduces realized revenue to about **58.69%** of all-order revenue (based on item totals).
+- In this dataset, category ranking is unchanged when filtered to `Delivered` only: Electronics, Furniture, Grocery, Stationery.
+- Exactly one employee in each department earns above that department’s average salary, suggesting balanced salary distribution within departments.
+- Gold loyalty customers are geographically concentrated: only **Tampa** has Gold customers (count = 4).
+- Non-Gold customers are spread across other cities, with Silver appearing in Brandon/Sarasota/St. Petersburg and Bronze in Clearwater/Lakeland/Orlando.
